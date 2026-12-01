@@ -7,6 +7,10 @@ const port = 3000;
 //   回傳文字 "Hello, <name>!"
 //   例：/hello/Amy → Hello, Amy!
 
+app.get('/hello/:name', (req, res) => {
+  res.send("Hello, " + req.params);
+})
+
 
 // TODO 2：GET /calc?a=3&b=5&op=add
 //   回傳 JSON：{ "a": 3, "b": 5, "op": "add", "result": 8 }
