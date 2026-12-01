@@ -6,4 +6,7 @@ app.get('/', (req, res) => {
 });
 app.listen(port, () => {
     console.log(`Server running at http://localhost:${port}`);
-});
+});/*
+app.get('/about', (req, res) => {
+    //res.json({ "course": "網頁程式設計", "week": 11 })
+})*/
